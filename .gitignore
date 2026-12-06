@@ -220,4 +220,6 @@ __marimo__/
 .streamlit/secrets.toml
 
 # Data files
-
+Data/processed_data/
+Data/raw_data/
+Data/Notebook_Scientific_Data_Nature.ipynb
